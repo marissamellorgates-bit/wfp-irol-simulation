@@ -2,16 +2,16 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "6M81465oXzH":
+      case "5djWtt5ADAZ":
         Script1();
         break;
-      case "6RJqUJstqkG":
+      case "5uY66dabEJz":
         Script2();
         break;
-      case "68iUuFZ37ee":
+      case "5wXsQ6fjhIq":
         Script3();
         break;
-      case "5XzFtCKJavX":
+      case "6oXPARDu56J":
         Script4();
         break;
   }
