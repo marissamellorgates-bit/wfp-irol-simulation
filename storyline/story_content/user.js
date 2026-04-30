@@ -19,13 +19,7 @@ window.Script1 = function()
 var compliance = player.GetVar("ComplianceScore");
 var trust = player.GetVar("ClientTrust");
 var url = "https://docs.google.com/forms/d/e/1FAIpQLSc5GRjXluaZStq3gDdAw3sRGai0894NQuZsmYUZZXiEDmfXpg/viewform?usp=pp_url&entry.1318437539=Completed+Simulation&entry.679811049=Gold&entry.1307888778=" + compliance + "&entry.2099425527=" + trust;
-var a = document.createElement('a');
-a.href = url;
-a.target = '_blank';
-a.rel = 'noopener';
-document.body.appendChild(a);
-a.click();
-document.body.removeChild(a);
+window.location.href = url;
 
 }
 
